@@ -2,20 +2,20 @@ Here are some important guidelines for Apache Cordova
 
 ## Directory Structure
 
-`myapp/`
-`|-- config.xml`
-`|-- hooks/`
-`|-- merges/`
-`| | |-- android/`
-`| | |-- windows/`
-`| | |-- ios/`
-`|-- www/`
-`|-- platforms/`
-`| |-- android/`
-`| |-- windows/`
-`| |-- ios/`
-`|-- plugins/`
-  `|--cordova-plugin-camera/`
+    myapp/
+    |-- config.xml
+    |-- hooks/
+    |-- merges/
+    | | |-- android/
+    | | |-- windows/
+    | | |-- ios/
+    |-- www/
+    |-- platforms/
+    | |-- android/
+    | |-- windows/
+    | |-- ios/
+    |-- plugins/
+      |--cordova-plugin-camera/
 
 ## Important Files
 ### config.xml
