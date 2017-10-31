@@ -10,39 +10,38 @@ This will enable navigation to your site.
 
 3. Open index.js in the www\scripts folder, remove all the default code, and replace it with the following code.
 
-`var app = {`
-    `// Application Constructor`
-    `initialize: function() {`
-    `this.bindEvents();`
-    `},`
-    `bindEvents: function() {`
-        `document.addEventListener('deviceready', this.onDeviceReady, false);`
-    `},`
-    `onDeviceReady: function() {`
-        `app.receivedEvent('deviceready');`
+        var app = {
+            // Application Constructor
+            initialize: function() {
+            this.bindEvents();
+            },
+            bindEvents: function() {
+            document.addEventListener('deviceready', this.onDeviceReady, false);
+            },
+    onDeviceReady: function() {
+            app.receivedEvent('deviceready');
+    
+            // Here, we redirect to the web site.
+            var targetUrl = "https:// <yoursiteurl.azurewebsites.net>";
+            var bkpLink = document.getElementById("bkpLink");
+            bkpLink.setAttribute("href", targetUrl);
+            bkpLink.text = targetUrl;
+            window.location.replace(targetUrl);
+            },
+        // Note: This code is taken from the Cordova CLI template.
+        receivedEvent: function(id) {
+            var parentElement = document.getElementById(id);
+            var listeningElement = parentElement.querySelector('.listening');
+            var receivedElement = parentElement.querySelector('.received');
 
-        `// Here, we redirect to the web site.`
-        `var targetUrl = "https:// <yoursiteurl.azurewebsites.net>";`
-        `var bkpLink = document.getElementById("bkpLink");`
-        `bkpLink.setAttribute("href", targetUrl);`
-        `bkpLink.text = targetUrl;`
-        `window.location.replace(targetUrl);`
-`},`
-    `// Note: This code is taken from the Cordova CLI template.`
-    `receivedEvent: function(id) {`
-        `var parentElement = document.getElementById(id);`
-        `var listeningElement = parentElement.querySelector('.listening');`
-        `var receivedElement = parentElement.querySelector('.received');`
-
-        `listeningElement.setAttribute('style', 'display:none;');`
-        `receivedElement.setAttribute('style', 'display:block;');`
-
-        `console.log('Received Event: ' + id);`
-    `}`
-`};`
-
-`app.initialize();`
-
+            listeningElement.setAttribute('style', 'display:none;');
+            receivedElement.setAttribute('style', 'display:block;');
+    
+            console.log('Received Event: ' + id);
+        }
+        };
+    
+        app.initialize();
 
 The preceding code sets the URL of the native _WebView _window (using_ window.location.replace_) when Cordova's _deviceReady _event fires. In the _deviceReady _handler, you set the URL to the web site URL.
 
