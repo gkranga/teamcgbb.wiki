@@ -10,8 +10,13 @@ Please refer to [https://docs.microsoft.com/en-us/azure/mysql/quickstart-create-
 
 We need to setup firewall settings for the app to access the database. In the Azure Database for MySQL settings blade Under the Firewall rules heading, select the blank text box in the Rule Name column to begin creating the firewall rule. 
 For this Quick start, let's allow all IP addresses into the server by filling in boxes in each column with the following values:
-Rule name	Start IP	End IP
-AllowAllIps	0.0.0.0	255.255.255.255
+
+Rule name -  AllowAllIps
+
+Start IP -   0.0.0.0
+
+End IP   -   255.255.255.255
+
 Allowing all IP addresses is not secure. This example is provided for simplicity, but in a real-world scenario, you need to know the precise IP address ranges to add for your applications and users. 
 Please refer to [https://docs.microsoft.com/en-us/azure/mysql/howto-manage-firewall-using-portal](https://docs.microsoft.com/en-us/azure/mysql/howto-manage-firewall-using-portal)
 
