@@ -54,6 +54,6 @@ ssh-keygen -t rsa
 <I>the above command will prompt for your keyboard response 2 times with the following console output
 Enter file in which to save the key (/home/b/.ssh/id_rsa):
 Enter passphrase (empty for no passphrase):
-Hit the enter key for both the prompt
+<b>Hit the enter key for both the prompt
 </I>
 </pre>
