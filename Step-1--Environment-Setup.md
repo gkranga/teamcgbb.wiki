@@ -40,7 +40,7 @@ Connect to virtual machine
    > `ssh <your-account-name>@<vm-public-ip-address>`
 
 
-### Install azure CLI
+### Install azure CLI and perform the following environemnt set up steps
 This allows you to use the az commands to manage Azure from the shell.
 <pre>
 echo "deb [arch=amd64] https://packages.microsoft.com/repos/azure-cli/ wheezy main" | \
@@ -49,4 +49,11 @@ sudo apt-key adv --keyserver packages.microsoft.com --recv-keys 417A0893
 sudo apt-get install apt-transport-https
 sudo apt-get update && sudo apt-get install azure-cli
 sudo apt install docker.io
+cd
+ssh-keygen -t rsa
+<I>the above command will prompt for your keyboard response 2 times with the following console output
+Enter file in which to save the key (/home/b/.ssh/id_rsa):
+Enter passphrase (empty for no passphrase):
+Hit the enter key for both the prompt
+</I>
 </pre>
