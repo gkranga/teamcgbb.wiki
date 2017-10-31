@@ -1,11 +1,35 @@
 On the SSH terminal of the Ubuntu VM created in the previous step, run the following commands:
 1) set up az login from the VM. type the command <az login> which will show the code using which authenticate the device in the browser at http://aka/ms/devicelogin. After the successful login the screen should appear as below
 
+run the command az account show to verify that the az cli is working and copy the subscriton ID from the command output
 
 
+2) Set up the service Principal:
+run the command <<<az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/7ca97a71-5d21-4096-a9d4-572fcc338a95">>>
 
-1) az group create --name <your choice of name> --location westus
 
-2) az acs create --name=<your choice of cluster name> --resource-group=<resource group name from the above> --dns-prefix=<your choice of DNS prefix name> --orchestrator-type=kubernetes --ssh-key-value ~/.ssh/id_rsa.pub --admin-username=azureuser --master-count=1 --agent-count=2 --agent-vm-size=Standard_D1_v2
+Output of the above command:
 
-It will take about 20 min 
+{
+  "appId": "a869fefd-8299-43b1-ab70-908644eac141",
+  "displayName": "azure-cli-2017-04-13-17-06-35",
+  "name": "http://azure-cli-2017-04-13-17-06-35",
+  "password": "xxxxxxxxxxxxxxxxxx",
+  "tenant": "72f988bf-86f1-41af-91ab-2d7cd011db47"
+}
+
+Note: appId is the serviceprincipal and password is the service secret. This must be provided while creating the kubernetes cluster.
+
+3) Confirm your serviceprincipal by running the following commands in the new shell
+
+az login --service-principal -u <your app Id> -p <your password> --tenant <your tenant id> 
+
+az account show
+ 
+4) az group create --name <your choice of name> --location westus
+
+5) az acs create --name=<your choice of cluster name> --resource-group=<resource group name from the above> --dns-prefix=<your choice of DNS prefix name> --orchestrator-type=kubernetes --ssh-key-value ~/.ssh/id_rsa.pub --admin-username=azureuser --master-count=1 --agent-count=2 --agent-vm-size=Standard_D1_v2
+
+It will take about 20 min to provision the cluster. Go to the next steps of the labs and dont forget to run the following command after the cluster has been provisioned.
+
+6) az acs kubernetes get-credentials --resource-group=<your resource group name> --name=<your cluster name>
