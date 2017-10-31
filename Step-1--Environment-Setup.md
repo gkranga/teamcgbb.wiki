@@ -51,7 +51,8 @@ sudo apt-get update && sudo apt-get install azure-cli
 sudo apt install docker.io
 cd
 ssh-keygen -t rsa
-<I>the above command will prompt for your keyboard response 2 times with the following console output
+<I>
+<b>the above command will prompt for your keyboard response 2 times with the following console output</b>
 Enter file in which to save the key (/home/b/.ssh/id_rsa):
 Enter passphrase (empty for no passphrase):
 <b>Hit the enter key for both the prompt
