@@ -1,4 +1,4 @@
-1.	Using your favorite IDE, create a blank Cordova project. This will create the following structure. For Visual Studio 2017 - please refer to [Install Tools for Apache Cordova](https://docs.microsoft.com/en-us/visualstudio/cross-platform/tools-for-cordova/first-steps/installation). 
+1.	Using your favorite IDE, create a blank Cordova project. This will create the following structure. For Visual Studio 2017 - please refer to [Install Tools for Apache Cordova](https://docs.microsoft.com/en-us/visualstudio/cross-platform/tools-for-cordova/first-steps/installation). To create a fresh Visual Studio environment using Azure refer to [Visual Studio 2017 Development using a VM in Azure](https://blogs.msdn.microsoft.com/visualstudio/2015/01/08/azure-virtual-machine-images-for-visual-studio/)
 
  
 2.	Open config.xml and add an allow-navigation tag after the first set of <allow-intent.../> tags. (before the <platform> sections). 
