@@ -3,13 +3,13 @@ Here is the architecture:
 
 ![Architecture](https://github.com/gkranga/teamcgbb/blob/master/DiagramForContainerization.jpg)
 
-Original GIT Repo - [https://github.com/code-deal-blog/blog_repo](https://github.com/code-deal-blog/blog_repo)
+### Original GIT Repo - [https://github.com/code-deal-blog/blog_repo](https://github.com/code-deal-blog/blog_repo)
 
-Blog - [https://codedeal.wixsite.com/codedeal/single-post/shopping-portal-app-using-spring-mvc-spring-security-and-hibernate](https://codedeal.wixsite.com/codedeal/single-post/shopping-portal-app-using-spring-mvc-spring-security-and-hibernate)
+### Blog - [https://codedeal.wixsite.com/codedeal/single-post/shopping-portal-app-using-spring-mvc-spring-security-and-hibernate](https://codedeal.wixsite.com/codedeal/single-post/shopping-portal-app-using-spring-mvc-spring-security-and-hibernate)
 
-Azure App Services Deployment - [http://jspecom.azurewebsites.net/OnlineShoppingPortal/ ](http://jspecom.azurewebsites.net/OnlineShoppingPortal/ )
+### Azure App Services Deployment - [http://jspecom.azurewebsites.net/OnlineShoppingPortal/ ](http://jspecom.azurewebsites.net/OnlineShoppingPortal/ )
 
-Helpful Links:
+## ### Helpful Links:
 
 Java Spring MVC - [https://spring.io/guides/gs/serving-web-content/](https://spring.io/guides/gs/serving-web-content/)
 
