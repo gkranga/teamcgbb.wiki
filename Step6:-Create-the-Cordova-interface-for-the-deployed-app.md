@@ -3,7 +3,7 @@
  
 2. Open config.xml and add an allow-navigation tag after the first set of <allow-intent.../> tags. (before the <platform> sections). 
 
-    <allow-navigation href="https://<yoursiteurl.azurewebsites.net>" />
+'<allow-navigation href="https://<yoursiteurl.azurewebsites.net>" />'
 
 This will enable navigation to your site. 
 
