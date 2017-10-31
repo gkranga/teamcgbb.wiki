@@ -18,7 +18,7 @@ This will enable navigation to your site.
             bindEvents: function() {
             document.addEventListener('deviceready', this.onDeviceReady, false);
             },
-    onDeviceReady: function() {
+        onDeviceReady: function() {
             app.receivedEvent('deviceready');
     
             // Here, we redirect to the web site.
