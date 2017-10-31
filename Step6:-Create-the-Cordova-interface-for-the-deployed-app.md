@@ -1,1 +1,65 @@
-Perform the following
+1.	Using your favorite IDE, create a Cordova project. This will create the following structure
+
+ 
+2.	Open config.xml and add an allow-navigation tag after the first set of <allow-intent.../> tags. (before the <platform> sections). 
+<allow-navigation href="https://<yoursiteurl.azurewebsites.net>" />
+This will enable navigation to your site. 
+3.	Open index.js in the www\scripts folder, remove all the default code, and replace it with the following code.
+
+var app = {
+    // Application Constructor
+    initialize: function() {
+    this.bindEvents();
+    },
+    bindEvents: function() {
+        document.addEventListener('deviceready', this.onDeviceReady, false);
+    },
+    onDeviceReady: function() {
+        app.receivedEvent('deviceready');
+
+        // Here, we redirect to the web site.
+        var targetUrl = "https:// <yoursiteurl.azurewebsites.net>";
+        var bkpLink = document.getElementById("bkpLink");
+        bkpLink.setAttribute("href", targetUrl);
+        bkpLink.text = targetUrl;
+        window.location.replace(targetUrl);
+},
+    // Note: This code is taken from the Cordova CLI template.
+    receivedEvent: function(id) {
+        var parentElement = document.getElementById(id);
+        var listeningElement = parentElement.querySelector('.listening');
+        var receivedElement = parentElement.querySelector('.received');
+
+        listeningElement.setAttribute('style', 'display:none;');
+        receivedElement.setAttribute('style', 'display:block;');
+
+        console.log('Received Event: ' + id);
+    }
+};
+
+app.initialize();
+The preceding code sets the URL of the native WebView window (using window.location.replace) when Cordova's deviceReady event fires. In the deviceReady handler, you set the URL to the web site URL.
+
+Most of the remaining code here is from the Cordova CLI blank template, and you don't need to worry about it right now.
+
+4.	Open index.html and replace all the HTML in the <body> element with the following HTML.
+
+Verifying connectivity..
+<a id="bkpLink" href="https://<yoursiteurl.azurewebsites.net>""> Site Name</a>
+
+<div class="app">
+    <h1>Apache Cordova</h1>
+    <div id="deviceready" class="blink">
+        <p class="event listening">Connecting to Device</p>
+        <p class="event received">Device is Ready</p>
+    </div>
+</div>
+<script type="text/javascript" src="cordova.js"></script>
+<script type="text/javascript" src="scripts/index.js"></script>
+
+5.	In index.html, replace the default Content-Security-Policy (CSP) <meta> element with the following <meta> element.
+
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https:// <yoursiteurl.azurewebsites.net> https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">
+By adding the web site URL to the default CSP (https://cordovahostedweb-starter.azurewebsites.net in this example), you specify that it is a trusted domain, and content from this site will be allowed in your hosted app.
+
+6.	Build and test the app in browser or Device Emulator. 
