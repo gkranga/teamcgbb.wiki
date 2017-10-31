@@ -2,7 +2,9 @@
 
  
 2.	Open config.xml and add an allow-navigation tag after the first set of <allow-intent.../> tags. (before the <platform> sections). 
+
 <allow-navigation href="https://<yoursiteurl.azurewebsites.net>" />
+
 This will enable navigation to your site. 
 
 3.	Open index.js in the www\scripts folder, remove all the default code, and replace it with the following code.
@@ -39,6 +41,7 @@ var app = {
 };
 
 app.initialize();
+
 The preceding code sets the URL of the native WebView window (using window.location.replace) when Cordova's deviceReady event fires. In the deviceReady handler, you set the URL to the web site URL.
 
 Most of the remaining code here is from the Cordova CLI blank template, and you don't need to worry about it right now.
