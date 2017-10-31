@@ -66,6 +66,6 @@ Most of the remaining code here is from the Cordova CLI blank template, and you 
 
 `<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https:// <yoursiteurl.azurewebsites.net> https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">`
 
-By adding the web site URL to the default CSP (https://cordovahostedweb-starter.azurewebsites.net in this example), you specify that it is a trusted domain, and content from this site will be allowed in your hosted app.
+By adding the web site URL to the default CSP (https://<yoursiteurl>.azurewebsites.net in this example), you specify that it is a trusted domain, and content from this site will be allowed in your hosted app.
 
 6.	Build and test the app in browser or Device Emulator. 
