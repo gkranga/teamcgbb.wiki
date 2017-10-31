@@ -49,6 +49,7 @@ sudo apt-key adv --keyserver packages.microsoft.com --recv-keys 417A0893
 sudo apt-get install apt-transport-https
 sudo apt-get update && sudo apt-get install azure-cli
 sudo apt install docker.io
+sudo apt-get install maven
 cd
 ssh-keygen -t rsa
 <I>
