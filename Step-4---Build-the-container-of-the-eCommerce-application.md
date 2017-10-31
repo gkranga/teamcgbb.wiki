@@ -15,5 +15,21 @@ b) configure
 ds.username=<username@servername>
 ds.password=<your password>
 
-6) cd ~/teamcgbb/OnlineShoppingPortal
-7) 
+6) cd ~/teamc/teamcgbb/OnlineShoppingPortal
+7) mvn clean install
+The above will build the app and the Build  success should show up on the console
+
+8) cp ~/teamc/teamcgbb/OnlineShoppingPortal/target/OnlineShoppingPortal.war ~/teamc/teamcgbb/OnlineShoppingPortal/coontainer/
+
+9) sudo docker build -t <username>/ecomm:latest .
+
+10) sudo docker run -tid -p 8080:8080 <username>/ecomm:latest
+
+11) sudo docker ps (verify that the container is running)
+
+12) open the firewall ports on Azure portal for port 8080 on the VM
+
+13) http://publicip:8080/OnlineShoppingPortal (verify that the shopping portal is available
+
+14) Perform the SQL queries in the DB as per the DB instruction steps and validate if user registration is possible. Login into user and experience the ecomm app
+
