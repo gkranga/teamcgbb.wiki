@@ -33,3 +33,5 @@ az account show
 It will take about 20 min to provision the cluster. Go to the next steps of the labs and dont forget to run the following command after the cluster has been provisioned.
 
 6) az acs kubernetes get-credentials --resource-group=<your resource group name> --name=<your cluster name>
+
+7) kubectl get nodes (should show the cluster nodes)
