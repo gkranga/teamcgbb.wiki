@@ -49,6 +49,11 @@ sudo apt-key adv --keyserver packages.microsoft.com --recv-keys 417A0893
 sudo apt-get install apt-transport-https
 sudo apt-get update && sudo apt-get install azure-cli
 sudo apt install docker.io
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java9-installer
+
+<I> The above command will show the UI with, accept with yes and proceed</I>
 sudo apt-get install maven
 cd
 ssh-keygen -t rsa
