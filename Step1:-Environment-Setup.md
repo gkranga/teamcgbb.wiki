@@ -3,7 +3,7 @@ Log in to Azure
 
 Create virtual machine
 1. Click the **New** button found on the upper left-hand corner of the Azure portal.
-2. Select **Compute**, input "Ubuntu" in **Filter**, and then select **Ubuntu Server 17.04**.
+2. Select **Compute**, input "Ubuntu" in **Filter**, and then select **Ubuntu Server 17.10**.
 
 ![](https://raw.githubusercontent.com/wiki/dazdaz/chirp/images/select-ubuntu-vm.PNG)
 Figure 1. create virtual machine
