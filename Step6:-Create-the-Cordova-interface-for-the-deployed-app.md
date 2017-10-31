@@ -47,24 +47,25 @@ The preceding code sets the URL of the native _WebView _window (using_ window.lo
 
 Most of the remaining code here is from the Cordova CLI blank template, and you don't need to worry about it right now.
 
-4.	Open index.html and replace all the HTML in the <body> element with the following HTML.
+4.	Open index.html and replace all the HTML in the \<body> element with the following HTML.
 
-`Verifying connectivity..`
-`<a id="bkpLink" href="https://<yoursiteurl.azurewebsites.net>""> Site Name</a>`
+        Verifying connectivity..
+        <a id="bkpLink" href="https://<yoursiteurl.azurewebsites.net>""> Site Name</a>
+    
+        <div class="app">
+            <h1>Apache Cordova</h1>
+            <div id="deviceready" class="blink">
+                <p class="event listening">Connecting to Device</p>
+                <p class="event received">Device is Ready</p>
+            </div>
+        </div>
+        <script type="text/javascript" src="cordova.js"></script>
+        <script type="text/javascript" src="scripts/index.js"></script>
+    
 
-`<div class="app">`
-    `<h1>Apache Cordova</h1>`
-    `<div id="deviceready" class="blink">`
-        `<p class="event listening">Connecting to Device</p>`
-        `<p class="event received">Device is Ready</p>`
-    `</div>`
-`</div>`
-`<script type="text/javascript" src="cordova.js"></script>`
-`<script type="text/javascript" src="scripts/index.js"></script>`
+5.	In index.html, replace the default Content-Security-Policy (CSP) \<meta> element with the following <meta> element.
 
-5.	In index.html, replace the default Content-Security-Policy (CSP) <meta> element with the following <meta> element.
-
-`<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https:// <yoursiteurl.azurewebsites.net> https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">`
+    \<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https://<yoursiteurl.azurewebsites.net> https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">
 
 By adding the web site URL to the default CSP (https://<yoursiteurl>.azurewebsites.net in this example), you specify that it is a trusted domain, and content from this site will be allowed in your hosted app.
 
