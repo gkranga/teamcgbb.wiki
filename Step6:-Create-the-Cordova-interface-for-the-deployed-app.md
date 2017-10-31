@@ -1,9 +1,10 @@
-1.	Using your favorite IDE, create a Cordova project. This will create the following structure
+1.	Using your favorite IDE, create a blank Cordova project. This will create the following structure. For Visual Studio 2017 - please refer to [Install Tools for Apache Cordova](https://docs.microsoft.com/en-us/visualstudio/cross-platform/tools-for-cordova/first-steps/installation). 
 
  
 2.	Open config.xml and add an allow-navigation tag after the first set of <allow-intent.../> tags. (before the <platform> sections). 
 <allow-navigation href="https://<yoursiteurl.azurewebsites.net>" />
 This will enable navigation to your site. 
+
 3.	Open index.js in the www\scripts folder, remove all the default code, and replace it with the following code.
 
 var app = {
