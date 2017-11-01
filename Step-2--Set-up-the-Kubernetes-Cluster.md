@@ -38,4 +38,5 @@ Note: appId is the serviceprincipal and password is the service secret. This mus
 
 6) Confirm the nodes have been created
 
-` kubectl get nodes (should show the cluster nodes)`
+` kubectl get nodes` 
+(should show the cluster nodes)
