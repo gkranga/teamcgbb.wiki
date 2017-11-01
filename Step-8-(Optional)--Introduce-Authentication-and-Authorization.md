@@ -1,6 +1,6 @@
 Try a sample app with Google OAuth2 autentization/authorization
 
-# Spring Security OAuth2 sample app with Google
+##  Spring Security OAuth2 sample app with Google
 
 This is a sample Spring MVC web application which secured by Spring Security.
 Instead of using form-based security, it is secured by Spring Security OAuth2 and the OAuth2 provider is Google.
@@ -10,7 +10,7 @@ The [google-oauth2.properties](spring-security-mvc-oauth2-google/src/main/resour
 - `oauth2.clientId`
 - `oauth2.clientSecret`
 
-## Working Tasks in this step
+###  Working Tasks in this step
 
 1. To register a Google App perform the following steps:
   * Go to https://console.developers.google.com and login with your Google account.
