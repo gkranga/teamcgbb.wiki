@@ -4,7 +4,7 @@ On the development VM perform the following tasks:
 2) cd teamc
 3) git clone https://github.com/gkranga/teamcgbb
 4) cd teamcgbb/OnlineShoppingPortal/src/main/resources
-5) Edit the file <ds-hibernate-cfg.propertiesusing> your choice of editor.
+5) Edit the file <ds-hibernate-cfg.properties> using your choice of editor.
 
 change the following lines in the config file:
 a) ds.url=jdbc:mysql://localhost:3306/buddy1 to be changed to the connection string obtained from the previous DB configuration step. This line will appear as below
@@ -19,7 +19,7 @@ ds.password=<your password>
 7) mvn clean install
 The above will build the app and the Build  success should show up on the console
 
-8) cp ~/teamc/teamcgbb/OnlineShoppingPortal/target/OnlineShoppingPortal.war ~/teamc/teamcgbb/OnlineShoppingPortal/coontainer/
+8) cp ~/teamc/teamcgbb/OnlineShoppingPortal/target/OnlineShoppingPortal.war ~/teamc/teamcgbb/OnlineShoppingPortal/container/
 
 9) sudo docker build -t <username>/ecomm:latest .
 
