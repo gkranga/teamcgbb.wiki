@@ -1,11 +1,12 @@
 On the SSH terminal of the Ubuntu VM created in the previous step, run the following commands:
-1) 'set up az login' from the VM. type the command 'az login' which will show the code using which authenticate the device in the browser at http://aka/ms/devicelogin. After the successful login the screen should appear as below
+1) `set up az login `from the VM. type the command `az login` which will show the code using which authenticate the device in the browser at http://aka/ms/devicelogin. After the successful login the screen should appear as below
 
-run the command 'az account show' to verify that the az cli is working and copy the subscriton ID from the command output
+run the command `az account show` to verify that the az cli is working and copy the subscriton ID from the command output
 
 
 2) Set up the service Principal:
-run the command <<<az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/7ca97a71-5d21-4096-a9d4-572fcc338a95">>>
+run the command 
+`az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/7ca97a71-5d21-4096-a9d4-572fcc338a95"`
 
 
 Output of the above command:
