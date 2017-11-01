@@ -49,6 +49,12 @@ sudo apt-key adv --keyserver packages.microsoft.com --recv-keys 417A0893
 sudo apt-get install apt-transport-https
 sudo apt-get update && sudo apt-get install azure-cli
 sudo apt install docker.io
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java9-installer
+
+<I> The above command will show the UI with, accept with yes and proceed</I>
+sudo apt-get install maven
 cd
 ssh-keygen -t rsa
 <I>
@@ -57,4 +63,10 @@ Enter file in which to save the key (/home/b/.ssh/id_rsa):
 Enter passphrase (empty for no passphrase):
 <b>Hit the enter key for both the prompt
 </I>
+
+curl -LO https://storage.googleapis.com/kubernetes-release/release/$(curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)/bin/linux/amd64/kubectl
+chmod +x ./kubectl
+mv ./kubectl /usr/local/bin/kubectl
+
+
 </pre>
