@@ -10,6 +10,11 @@ The [google-oauth2.properties](spring-security-mvc-oauth2-google/src/main/resour
 - `oauth2.clientId`
 - `oauth2.clientSecret`
 
+## Prerequisites
+
+* Java SDK 1.7 or above (Maven 3.3+ requires Java SDK 1.7 or above)
+* [Maven](https://maven.apache.org/download.cgi) 3.x
+
 ## Working Tasks in this step
 
 1. To register a Google App perform the following steps:
