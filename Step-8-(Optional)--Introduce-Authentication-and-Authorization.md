@@ -10,9 +10,9 @@ The [google-oauth2.properties](spring-security-mvc-oauth2-google/src/main/resour
 - `oauth2.clientId`
 - `oauth2.clientSecret`
 
-###  Working Tasks in this step
+##  Working Tasks in this step
 
-1. To register a Google App perform the following steps:
+### 1. To register a Google App perform the following steps:
   * Go to https://console.developers.google.com and login with your Google account.
   * If you don't have a project, create a new one from "Create Project" button in the Dashboard and then click into the project.
   * In the menu on the left side select "APIs & auth" --> "Credentials" --> "Create credentials" --> "OAuth client ID".
@@ -27,11 +27,11 @@ The [google-oauth2.properties](spring-security-mvc-oauth2-google/src/main/resour
   * In OAuth client popup, copy the client ID and client Secret and update the properties file
   * Make sure you update the mandatory values on the "APIs & auth" --> "Consent screen" page as the application will not work without it.
 
-2. Build & deploy this sample application
+### 2. Build & deploy this sample application
   * To build this web application, run the command locally.
     - mvn clean package
   * To run this application locally, run the command locally.
     - mvn jetty:run-war
 
-3. Try to access secured resources
+### 3. Try to access secured resources
   * When you have a the Google App configured, the Spring application is running, and you navigate to `http://localhost:8080/`*context-path*. It will show a welcome page with a link to a secured page. When you click on this link, you'll be asked to authenticate (if not yet authenticated). This will redirect you to a Google login page. Upon login it will ask you to authorize your application for access to your account to get email and profile data. On successful login it will render the secured HTML page which means the authentication was successful. It will also show some user information (e.g. ID, user name, and email).
