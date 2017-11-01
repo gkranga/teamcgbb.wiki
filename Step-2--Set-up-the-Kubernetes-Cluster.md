@@ -28,9 +28,9 @@ Note: appId is the serviceprincipal and password is the service secret. This mus
  
 4) Create Resource Group and a Container Service using Kubernetes
 
-     az group create --name <your choice of name> --location westus
-
-     az acs create --name=<your choice of cluster name> --resource-group=<resource group name from the above> --dns-prefix=<your choice of DNS prefix name> --orchestrator-type=kubernetes --ssh-key-value ~/.ssh/id_rsa.pub --admin-username=azureuser --master-count=1 --agent-count=2 --agent-vm-size=Standard_D1_v2
+        az group create --name <your choice of name> --location westus
+    
+        az acs create --name=<your choice of cluster name> --resource-group=<resource group name from the above> --dns-prefix=<your choice of DNS prefix name> --orchestrator-type=kubernetes --ssh-key-value ~/.ssh/id_rsa.pub --admin-username=azureuser --master-count=1 --agent-count=2 --agent-vm-size=Standard_D1_v2
     
 5) It will take about 20 min to provision the cluster. Go to the next steps of the labs and dont forget to run the following command after the cluster has been provisioned.
 
