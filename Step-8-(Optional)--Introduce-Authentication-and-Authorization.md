@@ -1,4 +1,4 @@
-# Step A (Optional) - Try a sample app with Google OAuth2 autentization/authorization
+Try a sample app with Google OAuth2 autentization/authorization
 
 # Spring Security OAuth2 sample app with Google
 
