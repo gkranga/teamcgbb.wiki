@@ -5,20 +5,20 @@ On the SSH terminal of the Ubuntu VM created in the previous step, run the follo
 [
   {
     "cloudName": "AzureCloud",
-    "id": "7ca97a71-5d21-4096-a9d4-572fcc338a95",
+    "id": "xxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx",
     "isDefault": true,
     "name": "Microsoft Azure Internal Consumption",
     "state": "Enabled",
-    "tenantId": "72f988bf-86f1-41af-91ab-2d7cd011db47",
+    "tenantId": "yyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyy",
     "user": {
-      "name": "a869fefd-8299-43b1-ab70-908644eac141",
+      "name": "zzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzz",
       "type": "servicePrincipal"
     }
   }
 ]
 ```
 
-Run the command `**az account show**` to verify that the above output is shown again. Copy the value between the quotes of the key id
+Run the command `az account show` to verify that the above output is shown again. Copy the value between the quotes of the key id
 
 
 2) Set up the service Principal: (This is a one time activity which generates appId (called as service principal) and the client secret. If you have already created the serviceprincipal, reuse the same serviceprincipal and the cleint secret to set up the kubernetes cluster. 
