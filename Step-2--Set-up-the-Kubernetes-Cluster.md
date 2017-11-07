@@ -27,7 +27,7 @@ The above output shows that the service principal has already been created. If t
 2) Set up the service Principal: (This is a one time activity which generates appId (called as service principal) and the client secret. If you have already created the serviceprincipal skip this step). 
 
 Run the following command 
-`az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/<<xxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx from previous step>>"`
+$`az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/<<xxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx from previous step>>"`$
 
 Output of the above command:
 
