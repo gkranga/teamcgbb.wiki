@@ -5,7 +5,7 @@ On the SSH terminal of the Ubuntu VM created in the previous step, run the follo
 `[
   {
     "cloudName": "AzureCloud",
-    "id": <d>"7ca97a71-5d21-4096-a9d4-572fcc338a95"</d>,
+    "id": "7ca97a71-5d21-4096-a9d4-572fcc338a95",
     "isDefault": true,
     "name": "Microsoft Azure Internal Consumption",
     "state": "Enabled",
