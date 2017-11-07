@@ -51,7 +51,7 @@ Note: appId is the serviceprincipal and password is the service secret. This mus
  
 4) Create Resource Group and a Container Service using Kubernetes
 
-`az group create --name <your choice of name> --location westus
+`az group create --name <your choice of name> --location westus`
 
 `az acs create -n <<your choice of clustername>> -g <<resourceGroupName from above>> --dns-prefix=<<your choice >> --orchestrator-type=kubernetes --ssh-key-value=~/.ssh/id_rsa.pub --admin-username=<<any username serverlogin>> --master-count=1 --agent-count=2 --agent-vm-size=Standard_D1_v2 --service-principal=<<zzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzz>> --client-secret=<<pppppppppppppppppp>>`
    
