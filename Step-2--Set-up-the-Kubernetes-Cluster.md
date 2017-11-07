@@ -50,12 +50,12 @@ Note: appId is the serviceprincipal and password is the service secret. This mus
 `az account show`
  
 4) Create Resource Group and a Container Service using Kubernetes
-```
-        az group create --name <your choice of name> --location westus
+
+        `az group create --name <your choice of name> --location westus`
     
-        az acs create -n <<your choice of clustername>> -g <<resourceGroupName from above>> --dns-prefix=<<your choice >> --orchestrator-type=kubernetes --ssh-key-value=~/.ssh/id_rsa.pub --admin-username=<<any username serverlogin>> --master-count=1 --agent-count=2 --agent-vm-size=Standard_D1_v2 --service-principal=<<zzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzz>> --client-secret=<<pppppppppppppppppp>>
+        `az acs create -n <<your choice of clustername>> -g <<resourceGroupName from above>> --dns-prefix=<<your choice >> --orchestrator-type=kubernetes --ssh-key-value=~/.ssh/id_rsa.pub --admin-username=<<any username serverlogin>> --master-count=1 --agent-count=2 --agent-vm-size=Standard_D1_v2 --service-principal=<<zzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzz>> --client-secret=<<pppppppppppppppppp>>`
    
- ```
+
 Note: id_rsa.pub file above is the public key of the key pair and it must be in the Openssh format. If you have generated the key pair using puttygen on windows it generates .ppk (private) and .pem(publickkey) files which are not openssh format. To convert the 
 
 5) It will take about 20 min to provision the cluster. Go to the next steps of the labs and dont forget to run the following command after the cluster has been provisioned.
