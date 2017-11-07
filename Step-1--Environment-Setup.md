@@ -1,10 +1,22 @@
 
 1. Log in to the Azure portal at http://portal.azure.com.
-2. Click on azure shell and run the following commands to deploy the container in Azure container instance. This container has the pre-provisioned environment and tools which will be used to build the Java application and work on the rest of this project.
+2. create a Ubuntu VM (any version) though the portal. Provide appropriate userid/password
+3. Connect to the VM using putty.
 
-`az group create --name <<resource group name>> --location westus`
+run the following command on the console:
 
-`az container create --name ubuntucontainer --image gkranga/rangaubuntu1 --resource-group <<resource group name given above>> --ip-address public`
+`sudo apt install -y docker.io`
 
-`az container show --name ubuntucontainer --resource-group <<resource group name given above>>`
+run the following command to run the container which has all the necessary environment built in to perform the exercises. To understand the details of what is in the environment study the corresponding dockerfile on Dockerhub.
 
+`sudo docker run -tid gkranga/rangaubuntu1`
+
+validate if the container is running with the command:
+
+`sudo docker ps`
+
+from the above command output copy the <container ID> and run the following command to get into the container
+
+`sudo docker exec -ti <container ID> bash`
+
+run the rest of the labs on this console.
