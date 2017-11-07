@@ -1,4 +1,4 @@
-On the SSH terminal of the Ubuntu VM created in the previous step, run the following commands:
+On the terminal of the container from the previous step, run the following commands:
 1) Set up `az login `from the VM. type the command `az login` which will show the code using which authenticate the device in the browser at http://aka/ms/devicelogin. After the successful login the screen should appear as below:
 
 ```
