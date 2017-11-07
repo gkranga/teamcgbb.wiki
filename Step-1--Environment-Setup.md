@@ -42,16 +42,22 @@ Connect to virtual machine
 
 ### Install azure CLI and perform the following environemnt set up steps
 This allows you to use the az commands to manage Azure from the shell.
-<pre>
-echo "deb [arch=amd64] https://packages.microsoft.com/repos/azure-cli/ wheezy main" | \
-     sudo tee /etc/apt/sources.list.d/azure-cli.list
-sudo apt-key adv --keyserver packages.microsoft.com --recv-keys 417A0893
-sudo apt-get install apt-transport-https
-sudo apt-get update && sudo apt-get install azure-cli
-sudo apt install docker.io
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get update
-sudo apt-get install oracle-java9-installer
+
+`echo "deb [arch=amd64] https://packages.microsoft.com/repos/azure-cli/ wheezy main" | sudo tee /etc/apt/sources.list.d/azure-cli.list`
+
+`sudo apt-key adv --keyserver packages.microsoft.com --recv-keys 417A0893`
+
+`sudo apt-get install apt-transport-https`
+
+`sudo apt-get update && sudo apt-get install azure-cli`
+
+`sudo apt install docker.io`
+
+`sudo add-apt-repository ppa:webupd8team/java`
+
+`sudo apt-get update`
+
+`sudo apt-get install oracle-java9-installer`
 
 <I> The above command will show the UI with, accept with yes and proceed</I>
 sudo apt-get install maven
