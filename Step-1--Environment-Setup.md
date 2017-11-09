@@ -51,7 +51,7 @@ validate if the container is running with the command:
 
 `sudo docker ps`
 
-from the above command output copy the <container ID> and run the following command to get into the container
+from the above command output copy the `container ID` and run the following command to get into the container
 
 `sudo docker exec -ti <container ID> bash`
 
