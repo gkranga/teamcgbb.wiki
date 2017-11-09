@@ -66,3 +66,5 @@ Note: id_rsa.pub file above is the public key of the key pair and it must be in 
 
 ` kubectl get nodes` 
 (should show the cluster nodes)
+
+Now you are all set to deploy the ecommerce portal java application
