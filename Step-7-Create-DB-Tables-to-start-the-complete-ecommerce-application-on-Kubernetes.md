@@ -19,3 +19,5 @@ Run the following queries on the mysql prompt on cloud shell (Refer step 3)
 
 **insert into products values('S007','hibernate',110,19);**
 
+
+Now go the application URL page, register user and experience the ecommerce flows and also validate the data updates in the DB.
