@@ -46,25 +46,3 @@ Now run the command `create database <<your database>>` to create a database of 
 
 Now you are all set to run the application and connect to the database. 
 
-### Step E (This step should be executed before the first run of the application) - 
-
-Before we go ahead and use the application even for signup of a new account we need to execute following queries against our database\schema using on the mysql prompt on cloud shell:
-
-**insert into role values(1,'USER');**
-
-**insert into role values(2,'ADMIN');**
-
-**insert into products values('S001','Java',150,20);**
-
-**insert into products values('S002','Java8',160,1);**
-
-**insert into products values('S003','node',170,0);**
-
-**insert into products values('S004','angular',180,2);**
-
-**insert into products values('S005','jsp',190,5);**
-
-**insert into products values('S006','spring',120,10);**
-
-**insert into products values('S007','hibernate',110,19);**
-
