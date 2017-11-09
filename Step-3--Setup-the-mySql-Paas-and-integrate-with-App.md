@@ -30,40 +30,25 @@ Connect to the database created in step 1 using cloudshell and run the command
 refer to the screen shot below
 ![](https://github.com/gkranga/teamcgbb/blob/master/images/mysql%20password%20prompt.png)
 
-[https://dev.mysql.com/downloads/workbench/ ](https://dev.mysql.com/downloads/workbench/ )
-Please refer to [https://docs.microsoft.com/en-us/azure/mysql/connect-workbench ](https://docs.microsoft.com/en-us/azure/mysql/connect-workbench ) for detailed information on using MySQL workbench with Azure database for MySQL
+enter the password you had provided when provisioning the mysql DB.
+
+![](https://github.com/gkranga/teamcgbb/blob/master/images/mysql%20login%20screen.png)
+
+after the successful login you will get the mysql prompt
+
+run the query `show databases;` and verify that you are getting responses.
+
+![](https://github.com/gkranga/teamcgbb/blob/master/images/showdatabases.png)
+
 
 ### Step D -
+Now run the command `create database <<your database>>` to create a database of your choice of name 
 
-Once connected to Azure database for MySQL via workbench please create a new schema ex: onlineshopdb in the database created in step 1
+Now you are all set to run the application and connect to the database. 
 
-### Step E (To be executed after GitHub repo cloning for app containerization) -
+### Step E (This step should be executed before the first run of the application) - 
 
-Once the GitHub repo is cloned Please update hibernate configurations settings under the following structure
-OnlineShoppingPortal/src/main/resources/ds-hibernate-cfg.properties
-Sample settings:
-# DataSource
-	ds.database-driver=com.mysql.jdbc.Driver
-	
-	ds.url=jdbc:mysql://mydb.mysql.database.azure.com:3306/Myschemaname?verifyServerCertificate=true&useSSL=true&requireSSL=false
-	ds.username=xxxxxx@xxxxxxx
-
-	ds.password=*************
-	
-	
-# Hibernate Config
-	hibernate.dialect=org.hibernate.dialect.MySQLDialect
-	hibernate.show_sql=false
-	current_session_context_class=thread
-	hibernate.hbm2ddl.auto=update
-
-### Step F (This step is auto-executed on docker run) -
-
-Since the application is built using hibernate; the database objects like table are created automatically with relevant schema on build and deploy
-
-### Step G (This step should be executed before the first run of the application) - 
-
-Before we go ahead and use the application even for signup of a new account we need to execute following queries against our database\schema using workbench tool:
+Before we go ahead and use the application even for signup of a new account we need to execute following queries against our database\schema using on the mysql prompt on cloud shell:
 
 **insert into role values(1,'USER');**
 
