@@ -17,8 +17,11 @@ Start IP -   0.0.0.0
 
 End IP   -   255.255.255.255
 
+Alternatively: you can choose to allow only the 10.x.x.x IP range of the kubernetes vnet.
+
 Allowing all IP addresses is not secure. This example is provided for simplicity, but in a real-world scenario, you need to know the precise IP address ranges to add for your applications and users. 
 Please refer to [https://docs.microsoft.com/en-us/azure/mysql/howto-manage-firewall-using-portal](https://docs.microsoft.com/en-us/azure/mysql/howto-manage-firewall-using-portal)
+
 
 ### Step C – 
 
