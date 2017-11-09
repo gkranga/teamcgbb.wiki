@@ -55,4 +55,4 @@ from the above command output copy the `container ID` and run the following comm
 
 `sudo docker exec -ti <container ID> bash`
 
-run the rest of the labs on this console.
+run the rest of the labs on this console. Ensure that you don's kill this container, throughout the labs. Once you kill the container, all the changes you made into container will be lost.
