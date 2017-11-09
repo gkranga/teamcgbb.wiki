@@ -28,7 +28,7 @@ Please refer to [https://docs.microsoft.com/en-us/azure/mysql/howto-manage-firew
 Connect to the database created in step 1 using cloudshell and run the command 
 `mysql -h <<hostname>>` -p
 refer to the screen shot below
-![] (https://github.com/gkranga/teamcgbb/blob/master/images/mysql%20password%20prompt.png)
+![](https://github.com/gkranga/teamcgbb/blob/master/images/mysql%20password%20prompt.png)
 
 [https://dev.mysql.com/downloads/workbench/ ](https://dev.mysql.com/downloads/workbench/ )
 Please refer to [https://docs.microsoft.com/en-us/azure/mysql/connect-workbench ](https://docs.microsoft.com/en-us/azure/mysql/connect-workbench ) for detailed information on using MySQL workbench with Azure database for MySQL
