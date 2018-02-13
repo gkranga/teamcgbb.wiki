@@ -9,9 +9,11 @@ From the previous step, copy the following data points:
 
 Now run the following commands to get the base 64 encoding of the above 3 data (url, username & password)
 
-echo -n "<<jdbc url from the above>>" | base64
-echo -n "<<username from the above>>" | base64
-echo -n "<<mysql password>>" | base64
+echo -n "jdbc url from the above" | base64
+
+echo -n "username from the above" | base64
+
+echo -n "mysql password" | base64
 
 copy paste the output of the above in any file/note (ensure that you don't add any extra spaces while copying)
 
