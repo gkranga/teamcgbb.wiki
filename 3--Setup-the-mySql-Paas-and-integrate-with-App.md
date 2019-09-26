@@ -42,7 +42,7 @@ run the query `show databases;` and verify that you are getting responses.
 
 
 ### Step D -
-Now run the command `create database <<your database>>` to create a database of your choice of name 
+Now run the command `create database _name_of_your_choice_` to create a database of your choice of name 
 
 Now you are all set to run the application and connect to the database. 
 
