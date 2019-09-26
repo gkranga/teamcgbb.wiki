@@ -1,7 +1,7 @@
 On the console of the container from step1 run the following commands:
 
 From the previous step, copy the following data points:
-1) the JDBC URL for connecting to the database. Copy the text as shown in the highlighted section of the text
+1) The JDBC URL for connecting to the database. Copy the text as shown in the highlighted section of the text. In the coped string, replace the _{your_database} _ with the name of your choice. Note that this is the same name you should configure while creating the DB in the database creation step.
 ![](https://github.com/gkranga/teamcgbb/blob/master/images/JDBC.png)
 2) username of the DB
 ![](https://github.com/gkranga/teamcgbb/blob/master/images/DB%20Username.png)
@@ -9,7 +9,7 @@ From the previous step, copy the following data points:
 
 Now run the following commands to get the base 64 encoding of the above 3 data (url, username & password)
 
-echo -n "jdbc url from the above" | base64
+echo -n "jdbc url edited from the above" | base64
 
 echo -n "username from the above" | base64
 
